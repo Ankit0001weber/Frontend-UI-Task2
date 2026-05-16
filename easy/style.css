@@ -1,0 +1,215 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    padding: 10px;
+    color: white;
+}
+nav{
+    width: 100%;
+    height: 50px;
+    display: flex;
+    gap:500px;
+    align-items: center;
+    /* background-color: red; */
+}
+#nav-center{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-right: 20px;
+}
+#nav-right button{
+    background-color: black;
+    color: white;
+    border: 2px solid grey;
+    padding: 5px;
+    position: relative;
+    right: 40px;
+}
+#section-1{
+    margin-top: 20px;
+    height: 200px;
+    width: 100%;
+    
+}
+#heading h1{
+    align-items: center;
+    justify-content: center;
+    font-size: 150px;
+    margin-left: 190px;
+}
+.section-bottom{
+    width: 100%;
+    height: 60px;
+    margin-top: 10px;
+    text-align: center;
+    position: relative
+    ;
+    
+}
+.buttons{
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 10px;
+    border: 4px solid black;
+    border-radius: 30%;
+}
+#btn1 button{
+    width: 50px;
+    height: 30px;
+    border-radius: 30%;
+    color: white;
+    background-color: orangered;
+}
+#btn2 button{
+    width: 50px;
+    height: 30px;
+    border-radius: 30%;
+    color: white;
+    background-color: black;
+    border: 2px solid white;
+}
+#btn3 button{
+    width: 50px;
+    height: 30px;
+    border-radius: 30%;
+    color: white;
+    background-color: black;
+    border: 2px solid white;
+}
+#btn4 button{
+    width: 70px;
+    height: 30px;
+    border-radius: 30%;
+    color: white;
+    background-color: black;
+    border: 2px solid white;
+}
+footer{
+    justify-content: center;
+    gap: 80px;
+    width: 100%;
+    height: 300px;
+    
+    display: flex;
+    flex-direction: row;
+}
+#box1{
+    position: relative;
+    margin: 20px;
+    margin-bottom: 10px;
+    height: 100%;
+    width: 300px;
+    background-color: rgba(0, 0, 0, 0.418);
+    /* background-color: crimson; */
+}
+#box2{
+    position: relative;
+    margin: 20px;
+    margin-bottom: 10px;
+    height: 100%;
+    width: 300px;
+    background-color: rgba(0, 0, 0, 0.418);
+
+    /* background-color: crimson; */
+}#box3{
+    position: relative;
+    margin: 20px;
+    margin-bottom: 10px;
+    height: 100%;
+    width: 300px;
+    background-color: rgba(0, 0, 0, 0.418);
+
+    /* background-color: crimson; */
+}
+#innerbox1{
+    padding: 20px;
+    height: 200px ;
+    width: 100%;
+    /* background-color: coral; */
+    background-image: url('./Screenshot\ 2026-05-13\ 041912.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    border-radius: 30px;
+}
+#innerbox2{
+    padding: 20px;
+    height: 200px ;
+    width: 90%;
+    /* background-color: coral; */
+    background-image: url('./innerbox2.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    border-radius: 30px;
+}#innerbox3{
+    padding: 20px;
+    height: 190px ;
+    width: 90%;
+    /* background-color: coral; */
+    background-image: url('./image.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    border-radius: 30px;
+}
+#tech button{
+    padding: 5px;
+    width: 60px;
+    margin-top: 15px;
+    margin-left: 16px;
+    border-radius: 40%;
+    background-color: rgba(163, 54, 14, 0.592);
+    color: orangered;
+    border: 3px solid black;
+}
+#saas button{
+    padding: 5px;
+    width: 60px;
+    margin-top: 15px;
+    margin-left: 16px;
+    border-radius: 40%;
+    background-color: rgba(163, 54, 14, 0.592);
+    color: orangered;
+    border: 3px solid black;
+}
+#marketing button{
+    padding: 5px;
+    width: 100px;
+    margin-top: 15px;
+    margin-left: 16px;
+    border-radius: 40%;
+    background-color: rgba(163, 54, 14, 0.592);
+    color: orangered;
+    border: 3px solid black;
+}
+#content1{
+    margin-top: 10px;
+    color: white;
+}
+#content2{
+    margin-top: 10px;
+    color: white;
+}
+#content3{
+    margin-top: 10px;
+    color: white;
+}
+#bottom1{
+    margin-top: 8px;
+    color: white;
+}
+#bottom2{
+    margin-top: 8px;
+    color: white;
+}
+#bottom3{
+    margin-top: 8px;
+    color: white;
+}
